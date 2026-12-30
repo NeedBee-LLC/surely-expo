@@ -28,7 +28,7 @@ jobs:
       - name: Install Sharp CLI
         run: yarn global add sharp-cli@^2.1.0
       - name: Cypress run
-        uses: cypress-io/github-action@v6
+        uses: cypress-io/github-action@v7
         with:
           start: yarn web
           wait-on: 'http://localhost:8081'
