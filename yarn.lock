@@ -8639,9 +8639,9 @@ synckit@^0.11.8:
     "@pkgr/core" "^0.3.6"
 
 systeminformation@^5.31.1:
-  version "5.31.17"
-  resolved "https://registry.yarnpkg.com/systeminformation/-/systeminformation-5.31.17.tgz#60bd1cdaeb34212b5ad2410608ee47d41d2d8560"
-  integrity sha512-TvFA9iwDWlMjqZVlKIJ0Cy+Zgm9ttlMx0SMRwJDMNKyhlEKWBMb3+WRwDi/3dvHdWbexpos4Osp4U49p5WjB5g==
+  version "5.33.46"
+  resolved "https://registry.yarnpkg.com/systeminformation/-/systeminformation-5.33.46.tgz#3b3e5bf6557a8f460d3cbbe07e5fc05f01ca0416"
+  integrity sha512-flQhF8W3mv1wHPGPBe4Nwg02KLlNagsEvtqnEqlEG7qxFH4zU/2/O4ilUUwUEIwsYjuRjnBusTgvldtBPV+Zhw==
 
 terminal-link@^2.1.1:
   version "2.1.1"
