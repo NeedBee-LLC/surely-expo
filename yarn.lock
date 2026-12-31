@@ -8412,10 +8412,10 @@ react-native-paper-dates@^0.23.9:
   dependencies:
     color "^5.0.3"
 
-react-native-paper@^5.15.0:
-  version "5.15.0"
-  resolved "https://registry.yarnpkg.com/react-native-paper/-/react-native-paper-5.15.0.tgz#3f99734b00f0305fc7dec6b80be86adc3d5acdf2"
-  integrity sha512-I/1CQLfW9VM0Oo5I5dQI/hjgf1I6q2S1wwgzAdsv6whAQ3zO97GWHwtgNh9se9j8zBOJ86afPTQKxxUL0IJd9A==
+react-native-paper@^5.15.5:
+  version "5.15.5"
+  resolved "https://registry.yarnpkg.com/react-native-paper/-/react-native-paper-5.15.5.tgz#05489905b43ad6df778633ce4ccb825788358e34"
+  integrity sha512-rHVig7ywtjBnnOLgrTeYmmfSHhjv1fyrrgfNh2S9OT40ZJOLkpFPrnvmXpExNRl8aOFEw6BP0S2suzPHrcLa4g==
   dependencies:
     "@callstack/react-theme-provider" "^3.0.9"
     color "^3.1.2"
