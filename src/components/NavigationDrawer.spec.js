@@ -11,6 +11,11 @@ import {safeAreaMetrics} from '../testUtils';
 import NavigationDrawer from './NavigationDrawer';
 
 jest.mock('../data/token', () => ({useToken: jest.fn()}));
+// Importing the real drawer loads Reanimated, which throws under Jest as of
+// 4.7 (`setCSSEventHandler` is not available in JSReanimated).
+jest.mock('@react-navigation/drawer', () => ({
+  DrawerContentScrollView: jest.requireActual('react-native').ScrollView,
+}));
 jest.mock('@react-navigation/native', () => ({
   ...jest.requireActual('@react-navigation/native'),
   useLinkTo: jest.fn(),
